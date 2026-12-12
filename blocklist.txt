@@ -45,6 +45,17 @@ adx-cfg-u1.ubixioe.com
 report.meituan.com
 analytics.meituan.net
 metrics-picture.dreport.meituan.net
+# Meituan Prism performance / event reports and SDK device-id log (only these names)
+prism-report-net.d.meituan.net
+prism-report-mtlive.d.meituan.net
+prism-report-custom.d.meituan.net
+prism-report-mrn.d.meituan.net
+prism-report-net.dreport.meituan.net
+prism-report-mtlive.dreport.meituan.net
+prism-report-custom.dreport.meituan.net
+prism-report-mrn.dreport.meituan.net
+dreport.meituan.net
+data-sdk-uuid-log.d.meituan.net
 # MoEngage marketing analytics SDK
 sdk-02.moengage.com
 sdk-04.moengage.com
@@ -142,6 +153,9 @@ analytics-fe.digital-cloud-uk.medallia.eu
 uc-track-gl.heytapmobi.com
 # OnePlus ColorOS log upload (only this name; other allawntech.com hosts are system services)
 eap-log-cn.allawntech.com
+# OnePlus / HeyTap system ad data and ad SMS (only these names)
+cl-data.ads.heytapmobi.com
+sms.ads.heytapmobi.com
 # Unidentified data endpoint queried by Douyin, behind a generic CDN landing page (only this name; remove this line if Douyin feed or live streams break)
 sdktt.data.tianwenca.com
 # LinkedIn Insight tag pixel (only this name; linkedin.com itself is left alone)
@@ -190,3 +204,29 @@ www.automizely-analytics.com
 analytics.us-1.gladly.chat
 # Tencent Cloud RUM (Aegis SDK) Silicon Valley report endpoint, used by a shopping site
 rumt-us.com
+# Kochava, mParticle and Singular mobile attribution / analytics SDKs (only these names)
+control.kochava.com
+kvinit-prod.api.kochava.com
+nativesdks.us1.mparticle.com
+s2s.singular.net
+# TikTok app log upload (only these names; if TikTok misbehaves, remove these first)
+log16-normal-useast8.tiktokv.us
+log-dr16-normal-useast5.tiktokv.us
+log-dr16-normal-useast8.tiktokv.us
+# Azure Application Insights, Elastic APM and Sumo Logic RUM intake (only these names)
+westus2-2.in.applicationinsights.azure.com
+bdbb8ccf57f74720a3cc74b4670a19b2.apm.eu-west-1.aws.cloud.es.io
+rum-collectors.us1.sumologic.com
+# Koddi travel ad measurement and Seedtag ads (only these names)
+measure.koddi.com
+s.seedtag.com
+# Sevio ad serving, seen on etherscan.io
+adx.ws
+# Google Floodlight conversion tags (only these advertiser IDs; numbers vary per advertiser)
+9224405.fls.doubleclick.net
+1359549.fls.doubleclick.net
+# Bank of America site analytics, Adobe first-party CNAME (only this name; the site is unaffected)
+smetrics.bankofamerica.com
+# Bambu Handy crash reporting and MakerWorld event tracking (only these names)
+sentry.bambu-lab.com
+event.bblmw.com
