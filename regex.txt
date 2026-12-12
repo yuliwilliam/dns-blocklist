@@ -18,3 +18,5 @@ web-player-tracker\.biliapi\.net$ # Bilibili web player tracker
 \.logs\.netflix\.com$ # Netflix device playback logs (nrdpNN.logs.netflix.com)
 (^|\.)g\.doubleclick\.net$ # Google ad serving and stats (googleads.g.doubleclick.net stays allowed by the DNSBL whitelist)
 (^|\.)analytics\.yahoo\.com$ # Yahoo analytics
+(^|\.)dreport\.meituan\.net$ # Meituan data report endpoints (logs, Prism, Babel, sniffer; some names have underscores)
+^[0-9]+\.fls\.doubleclick\.net$ # Google Floodlight conversion tags (numeric advertiser IDs)
