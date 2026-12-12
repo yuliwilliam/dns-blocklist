@@ -56,6 +56,16 @@ prism-report-custom.dreport.meituan.net
 prism-report-mrn.dreport.meituan.net
 dreport.meituan.net
 data-sdk-uuid-log.d.meituan.net
+# Meituan log, Prism and Babel reports (only these names; names with underscores under dreport.meituan.net need the regex)
+al-log.dreport.meituan.net
+prism-report-ddd.dreport.meituan.net
+babel-general.dreport.meituan.net
+# Dianping CAT application monitoring (only these names; shark.dianping.com is the app's network channel and stays allowed)
+catdot.dianping.com
+ipv4-ipv6-phase4.cat.sh.vip.dianping.com
+# Meituan LX (Lingxi) event tracking pixel endpoints (only these names; lx.meituan.net serves the SDK script and stays allowed)
+lx0.meituan.com
+lx1.meituan.net
 # MoEngage marketing analytics SDK
 sdk-02.moengage.com
 sdk-04.moengage.com
@@ -156,6 +166,11 @@ eap-log-cn.allawntech.com
 # OnePlus / HeyTap system ad data and ad SMS (only these names)
 cl-data.ads.heytapmobi.com
 sms.ads.heytapmobi.com
+# OnePlus / HeyTap user trace upload, CPC ad settings, ad assets and lock screen magazine ads (only these names)
+mdp-usertrace-cn.heytapdownload.com
+cpc-setting-cn.oppomobile.com
+adps-cdn-cn.allawnfs.com
+magazine-static-cpc.heytapimage.com
 # Unidentified data endpoint queried by Douyin, behind a generic CDN landing page (only this name; remove this line if Douyin feed or live streams break)
 sdktt.data.tianwenca.com
 # LinkedIn Insight tag pixel (only this name; linkedin.com itself is left alone)
@@ -230,3 +245,20 @@ smetrics.bankofamerica.com
 # Bambu Handy crash reporting and MakerWorld event tracking (only these names)
 sentry.bambu-lab.com
 event.bblmw.com
+# Taobao UT user tracking and Alipay ad gateway (only these names)
+h-adashx4bc.ut.taobao.com
+adgw-rr2.alipay.com
+# Weibo ad engine (uve), ad images and SDK monitoring (only these names)
+adstrategy.biz.weibo.com
+kadmimage.biz.weibo.com
+sdkmonitor.biz.weibo.com
+bootpreload.uve.weibo.com
+sdkapp.uve.weibo.com
+adimg.uve.weibo.com
+# Tencent Beacon analytics and NetEase tracing (only these names)
+otheve.beacon.qq.com
+shark-tracer.netease.com
+# Douyin ads, another region (only this name; ads5-normal-hj is above. If Douyin misbehaves, remove these first)
+ads5-normal-zjg.zijieapi.com
+# Bilibili impression beacon (returns a plain "OK"; only this name, other hdslb.com hosts serve images and scripts)
+bimp.hdslb.com
