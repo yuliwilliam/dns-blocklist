@@ -220,7 +220,6 @@ analytics.us-1.gladly.chat
 # Tencent Cloud RUM (Aegis SDK) Silicon Valley report endpoint, used by a shopping site
 rumt-us.com
 # Kochava, mParticle and Singular mobile attribution / analytics SDKs (only these names)
-control.kochava.com
 kvinit-prod.api.kochava.com
 nativesdks.us1.mparticle.com
 s2s.singular.net
