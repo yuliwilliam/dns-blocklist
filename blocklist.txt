@@ -355,3 +355,5 @@ youku-dsp.youku.com
 # Anker app and Logitech software usage reporting (only these names)
 analytics-dataprocess-us.anker.com
 datapipeline.logitech.io
+# Aqara Home app usage reporting, US region (only this name; device control and the app API use other aqara.com hosts)
+track-us.aqara.com
