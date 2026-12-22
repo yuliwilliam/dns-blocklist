@@ -262,3 +262,96 @@ shark-tracer.netease.com
 ads5-normal-zjg.zijieapi.com
 # Bilibili impression beacon (returns a plain "OK"; only this name, other hdslb.com hosts serve images and scripts)
 bimp.hdslb.com
+# Dynatrace browser RUM beacons (only these tenant hosts; js-cdn.dynatrace.com scripts are left alone)
+bf11886vua.bf.dynatrace.com
+bf47427jhn.bf.dynatrace.com
+bf41505zgt.bf.dynatrace.com
+bf26528hhp.bf.dynatrace.com
+bf64328cbg.bf.dynatrace.com
+bf99154egr.bf.dynatrace.com
+# Akamai mPulse browser RUM (whole domain)
+go-mpulse.net
+# Withings app analytics (RudderStack; only this name)
+prod.rudderstack.withings.net
+# HubSpot form performance reports (only these names; the forms themselves use other hosts)
+perf-na1.hsforms.com
+perf-eu1.hsforms.com
+# Sumo Logic RUM and log intake (only these names)
+rum.sumologic.com
+endpoint6.collection.us2.sumologic.com
+# Azure Application Insights intake, more regions (only these names)
+westus-0.in.applicationinsights.azure.com
+southcentralus-3.in.applicationinsights.azure.com
+eastus-8.in.applicationinsights.azure.com
+eastus2-3.in.applicationinsights.azure.com
+# BugSnag session tracking (only this name)
+sessions.bugsnag.com
+# Datadog browser RUM intake, AP1 region (only this name)
+browser-intake-ap1-datadoghq.com
+# VWO (Wingify) event collection (only this name)
+collect.wingify.net
+# Clicktale / Contentsquare session recording intake (only these names)
+c.clicktale.net
+k-aus1.clicktale.net
+l.clicktale.net
+# LinkedIn real user monitoring, more hosts (rum15 is above)
+rum3.perf.linkedin.com
+rum6.perf.linkedin.com
+rum22.perf.linkedin.com
+rum23.perf.linkedin.com
+# First-party site analytics hosts (only these names; the sites themselves are unaffected)
+smetrics.fedex.com
+smetric.hilton.com
+smetrics.staples.com
+smetrics.staplesadvantage.com
+metrics.melia.com
+metrics.cathaypacific.com
+cs.analytics.lego.com
+aa-metrics.jalan.net
+# Flashtalking ad serving (whole domain)
+flashtalking.com
+# Neustar / TransUnion AdAdvisor ad identity (whole domain)
+agkn.com
+# Hadron ID ad identity (whole domain)
+hadronid.net
+# Ad conversion tracking (whole domain)
+trkn.us
+# DoubleVerify ad verification, more hosts (only these names)
+maestro-uw1.tps.dv.tech
+cdn.dv.tech
+# Ad measurement, exchange, sync and bidding endpoints
+adsmeasurement.com
+pxl.iqm.com
+b1sync.outbrain.com
+ssp.disqus.com
+go.mediagotechnology.com
+t.adx.opera.com
+collector.iiqapps.com
+sync.pmbmonetize.live
+dsp.nrich.ai
+hb-analytics.nextmillmedia.com
+# LinkedIn ad pixels, more hosts (px.ads.linkedin.com is above)
+px4.ads.linkedin.com
+dc.ads.linkedin.com
+# Koddi travel ad beacon (returns a 1x1 GIF) and Jivox ad pixel on marriott.com (only these names)
+beam.koddi.com
+jvxpxl.marriott.com
+# Third-party ad / tracking hosts loaded by shopping and shipping sites (Criteo, SoftBank, unidentified)
+main.ctolabperfstats.com
+dm.slim02.jp
+prreqcroab.icu
+# Email open tracking pixel (only this name)
+pxl.mon-trk.com
+# RaaS LAB analytics beacon (only this name)
+beacon.raaslab-analytics.com
+# Sibling of sdktt.data.tianwenca.com above (remove both if Douyin feed or live streams break)
+sdkgen.data.tianwenca.com
+# Xiaohongshu ad images, more hosts (only these names)
+ads-hera-s1.xhscdn.com
+ads-i10.xhscdn.com
+# Taobao UT user tracking and Youku ad bidding (only these names)
+adashx.m.taobao.com
+youku-dsp.youku.com
+# Anker app and Logitech software usage reporting (only these names)
+analytics-dataprocess-us.anker.com
+datapipeline.logitech.io
