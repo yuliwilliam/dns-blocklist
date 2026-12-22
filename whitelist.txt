@@ -1,0 +1,48 @@
+# Names that must keep resolving even when an upstream list blocks them.
+# A leading dot allows the domain and all of its subdomains; without it only that exact name is allowed.
+# --- Code hosting and list downloads ---
+s3.amazonaws.com
+s3-1.amazonaws.com # CNAME for s3.amazonaws.com
+.github.com
+.githubusercontent.com
+github.map.fastly.net # CNAME for raw.githubusercontent.com
+.gitlab.com
+.sourceforge.net
+.pfsense.org
+.netgate.com
+# --- General sites ---
+google.com
+www.google.com
+youtube.com
+www.youtube.com
+youtube-ui.l.google.com # CNAME for youtube.com
+stackoverflow.com
+www.stackoverflow.com
+dropbox.com
+www.dropbox.com
+www.dropbox-dns.com # CNAME for dropbox.com
+pbs.twimg.com # Twitter / X images
+www.pbs.twimg.com # Twitter / X images
+cs196.wac.edgecastcdn.net # CNAME for pbs.twimg.com
+cs2-wac.apr-8315.edgecastdns.net # CNAME for pbs.twimg.com
+cs2-wac-us.8315.ecdns.net # CNAME for pbs.twimg.com
+cs45.wac.edgecastcdn.net # CNAME for pbs.twimg.com
+resolver1.opendns.com # used for public IP checks; DoH lists block it
+# --- Shopping, cashback and ad links ---
+googleads.g.doubleclick.net # Google search / shopping ad links
+tag.rmp.rakuten.com # Rakuten tag, cashback tracking
+utt.impactcdn.com # Impact affiliate / cashback script on shop sites
+sponsored-ads.amazon.com # Amazon sponsored product links
+# --- Devices and voice assistants ---
+.fls-na.amazon.com # Alexa
+.control.kochava.com # Alexa
+control.kochava.com # Alexa
+.device-metrics-us-2.amazon.com # Alexa
+arcus-uswest.amazon.com # Amazon app / Echo remote config
+dp-gw-na.amazon.com # Amazon device gateway
+avs-alexa-19-eu.amazon.com # Alexa Voice Service
+ftv-smtv.ntp-fireos.com # Fire TV time sync
+prod.amazoncrl.com # Amazon certificate revocation list
+edgesuite.net # a smart TV list has the Akamai apex, which would block every *.edgesuite.net name
+on-hwupgrade-o.api.leiniao.com # TCL TV firmware updates (the rest of leiniao.com stays blocked)
+cdn.samsungcloudsolution.com # Samsung device CDN; devices retry every second when it is blocked

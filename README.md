@@ -17,6 +17,7 @@ Everything here is telemetry, analytics, ad attribution or crash reporting that 
 |---|---|
 | `blocklist.txt` | Domain feed, one name per line, `#` starts a comment. pfBlockerNG fetches it daily from the raw URL. |
 | `regex.txt` | Patterns for names a plain list cannot express (every subdomain under a name that is itself a subdomain). pfBlockerNG cannot fetch regex from a URL, so this file is the source of truth and is copied by hand into DNSBL → Python Group Policy → Regex. Format: `pattern # Name`. |
+| `whitelist.txt` | Names that must keep resolving even when an upstream list blocks them. pfBlockerNG cannot fetch a whitelist from a URL, so this file is the source of truth and is copied by hand into DNSBL → DNSBL Whitelist. Change it here first, then sync. Format: `name # comment`; a leading dot also allows all subdomains. |
 | `doh-ips.txt` | IPv4 feed of public DNS resolver addresses, used by a firewall rule that rejects ports 443 and 853 to them, so clients cannot bypass local DNS with DoH / DoT / DoQ to a hard-coded IP. |
 
 Raw feed URLs:
