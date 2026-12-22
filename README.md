@@ -42,6 +42,10 @@ pfBlockerNG decides this per name, not per list:
 
 So a name goes into `blocklist.txt` when blocking the whole registrable domain is fine, or when the exact name is all that needs blocking. When every subdomain under a deeper name has to go (random per-app or per-region prefixes, for example), it goes into `regex.txt`.
 
+## Blocklist and whitelist are independent
+
+`blocklist.txt` says what a name is (tracking, ads, telemetry). `whitelist.txt` says what our own network lets through anyway. A name can be in both: the whitelist wins where it is used, and anyone who wants to block everything can use `blocklist.txt` alone. Do not remove a name from `blocklist.txt` just because it is whitelisted.
+
 ## What is deliberately not here
 
 Some names look like tracking but are left alone because blocking them breaks something people use:
